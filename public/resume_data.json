@@ -1,0 +1,133 @@
+{
+    "basic_info": {
+      "description_header": "Hi",
+      "description": "👋 I'm Arlan Minnis, a Senior Software Engineer with 8+ years of experience architecting and scaling SaaS platforms, enterprise applications, and cloud-native systems. I work across the full stack — Ruby on Rails and Node.js/NestJS on the backend, React and Next.js on the frontend — with deep expertise in API design, distributed systems, database performance, and DevOps automation on AWS and Azure. I've led architectural decisions, mentored engineering teams, and shipped production systems serving 500k+ monthly users and processing 20M+ background jobs a month. I care about clean architecture, secure and maintainable code, and building software that scales with the business.",
+      "section_name": {
+        "about": "About me",
+        "projects": "Projects",
+        "skills": "Skills",
+        "experience": "Experience"
+      }
+    },
+    "projects": [
+      {
+        "title": "AI Lesson & Content Generation Platform",
+        "startDate": "2025",
+        "description": "Built a Django platform that generates lesson plans, homework, blog posts, and strategy docs for educators and coaches. Uploaded reference documents (PDF/DOCX) are chunked and embedded with OpenAI's text-embedding-3-large model, stored in Pinecone, and retrieved with RAG to ground generated content. Output is shaped through composable prompt modules — persona, philosophy, tone, voice, and output format — plus a session-based chat interface for iterative refinement.",
+        "images": [
+          "images/portfolio/lesson-planner/cover.svg"
+        ],
+        "url": "",
+        "technologies": [
+          { "class": "devicon-python-plain", "name": "Python" },
+          { "class": "devicon-django-plain", "name": "Django" },
+          { "class": "devicon-postgresql-plain", "name": "PostgreSQL" },
+          { "class": "devicon-tailwindcss-original", "name": "Tailwind CSS" }
+        ]
+      },
+      {
+        "title": "AI-Powered Organizational Insights Platform",
+        "startDate": "2025",
+        "description": "Developed \"Pollaris Pathway\", a consulting platform that scores client organizations across strategic pillars and dimensions from survey and interview data. Responses are analyzed with GPT for phrase extraction and sentiment, matched against a configurable keyword-to-pillar map, and mapped into maturity quadrants (Emerging → Transformational) — auto-generating recommendations, insights, and quotes per pillar, with milestone tracking and role-based consultant/client views.",
+        "images": [
+          "images/portfolio/pollaris-pathway/cover.svg"
+        ],
+        "url": "",
+        "technologies": [
+          { "class": "devicon-python-plain", "name": "Python" },
+          { "class": "devicon-django-plain", "name": "Django" },
+          { "class": "devicon-djangorest-plain", "name": "Django REST" },
+          { "class": "devicon-postgresql-plain", "name": "PostgreSQL" }
+        ]
+      },
+      {
+        "title": "LLM Parameter Experimentation Lab",
+        "startDate": "2025",
+        "description": "Built LLM Lab, a full-stack Next.js tool for systematically testing how LLM parameters like temperature and top_p affect output quality. Generates responses across parameter grids and scores them with custom heuristics — readability, keyword coverage, structure, redundancy, coherence, and length — computed without extra LLM calls, then visualizes comparisons with Chart.js. Backed by Prisma/PostgreSQL with a deterministic mock LLM fallback for offline development, plus full experiment export to JSON.",
+        "images": [
+          "images/portfolio/llm-lab/cover.svg"
+        ],
+        "url": "",
+        "technologies": [
+          { "class": "devicon-nextjs-plain", "name": "Next.js" },
+          { "class": "devicon-typescript-plain", "name": "TypeScript" },
+          { "class": "devicon-prisma-original", "name": "Prisma" },
+          { "class": "devicon-tailwindcss-original", "name": "Tailwind CSS" }
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "BeanStock Ventures",
+        "title": "Senior Software Engineer",
+        "years": "07.2023 - present",
+        "mainTech": [
+          "Ruby on Rails",
+          "Node.js & NestJS"
+        ],
+        "technologies": [
+          "TypeScript",
+          "Express.js",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis",
+          "Sidekiq",
+          "RabbitMQ",
+          "Kafka",
+          "GraphQL",
+          "REST APIs",
+          "JWT / OAuth2 / RBAC",
+          "Docker",
+          "AWS",
+          "GitHub Actions",
+          "Jenkins"
+        ]
+      },
+      {
+        "company": "Kyra Solutions",
+        "title": "Senior Software Engineer",
+        "years": "03.2021 - 06.2023",
+        "mainTech": [
+          "Node.js & NestJS",
+          "React & Next.js"
+        ],
+        "technologies": [
+          "TypeScript",
+          "Express.js",
+          "MongoDB",
+          "PostgreSQL",
+          "Redis",
+          "BullMQ",
+          "Socket.IO",
+          "JWT / OAuth2 / RBAC",
+          "Tailwind CSS",
+          "AWS (EC2, S3, RDS, Lambda)",
+          "Docker",
+          "GitHub Actions",
+          "GitLab CI/CD",
+          "Jenkins"
+        ]
+      },
+      {
+        "company": "HKA Enterprises",
+        "title": "Software Engineer",
+        "years": "11.2018 - 02.2021",
+        "mainTech": [
+          "Ruby on Rails",
+          "Node.js"
+        ],
+        "technologies": [
+          "Express.js",
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "Sidekiq",
+          "Redis",
+          "RSpec",
+          "REST APIs",
+          "Git",
+          "Agile / Scrum"
+        ]
+      }
+    ]
+  }

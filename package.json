@@ -1,0 +1,55 @@
+{
+  "name": "arlan-minnis-portfolio",
+  "homepage": "https://arslan-minhas.github.io/portfolio/",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@iconify/react": "^6.0.2",
+    "bootstrap": "^5.3.8",
+    "embla-carousel-react": "^8.6.0",
+    "react": "^19.2.7",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.2.7",
+    "react-simple-typewriter": "^5.0.1",
+    "react-switch": "^7.1.0",
+    "react-vertical-timeline-component": "^4.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@vitejs/plugin-react": "^6.0.3",
+    "eslint": "^10.6.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "gh-pages": "^6.3.0",
+    "globals": "^17.7.0",
+    "jsdom": "^29.1.1",
+    "sass": "^1.101.0",
+    "vite": "^8.1.3",
+    "vitest": "^4.1.9"
+  }
+}
