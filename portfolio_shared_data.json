@@ -1,0 +1,52 @@
+{
+    "basic_info": {
+      "name": "Arlan Minnis",
+      "titles": [ "Senior Software Engineer", "Full-Stack Engineer", "Backend Architect", "Cloud & DevOps Engineer" ],
+      "social": [
+        {
+          "name": "github",
+          "url": "https://github.com/arslan-minhas",
+          "class": "fab fa-github"
+        },
+        {
+          "name": "email",
+          "url": "mailto:arlanminnis@gmail.com",
+          "class": "fas fa-envelope"
+        },
+        {
+          "name": "phone",
+          "url": "tel:+14155270144",
+          "class": "fas fa-phone"
+        }
+      ],
+      "image": "avatar.svg"
+    },
+    "skills": {
+      "icons": [
+        { "name": "JavaScript", "class": "devicon-javascript-plain", "level": "95" },
+        { "name": "TypeScript", "class": "devicon-typescript-plain", "level": "92" },
+        { "name": "Node.js", "class": "devicon-nodejs-plain", "level": "95" },
+        { "name": "NestJS", "class": "devicon-nestjs-original", "level": "90" },
+        { "name": "Express.js", "class": "devicon-express-original", "level": "90" },
+        { "name": "Ruby", "class": "devicon-ruby-plain", "level": "88" },
+        { "name": "Ruby on Rails", "class": "devicon-rails-plain", "level": "88" },
+        { "name": "React", "class": "devicon-react-original", "level": "93" },
+        { "name": "Next.js", "class": "devicon-nextjs-plain", "level": "85" },
+        { "name": "GraphQL", "class": "devicon-graphql-plain", "level": "82" },
+        { "name": "PostgreSQL", "class": "devicon-postgresql-plain", "level": "92" },
+        { "name": "MongoDB", "class": "devicon-mongodb-plain", "level": "85" },
+        { "name": "MySQL", "class": "devicon-mysql-original", "level": "80" },
+        { "name": "Redis", "class": "devicon-redis-plain", "level": "88" },
+        { "name": "Docker", "class": "devicon-docker-plain", "level": "92" },
+        { "name": "Kubernetes", "class": "devicon-kubernetes-plain", "level": "82" },
+        { "name": "AWS", "class": "devicon-amazonwebservices-plain-wordmark", "level": "92" },
+        { "name": "Azure", "class": "devicon-azure-plain", "level": "78" },
+        { "name": "Terraform", "class": "devicon-terraform-plain", "level": "80" },
+        { "name": "Nginx", "class": "devicon-nginx-original", "level": "78" },
+        { "name": "GitHub Actions", "class": "devicon-githubactions-plain", "level": "85" },
+        { "name": "Jenkins", "class": "devicon-jenkins-plain", "level": "78" },
+        { "name": "Git", "class": "devicon-git-plain", "level": "92" },
+        { "name": "Jest", "class": "devicon-jest-plain", "level": "85" }
+      ]
+    }
+  }

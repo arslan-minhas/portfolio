@@ -1,0 +1,53 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/dist
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# touched on 2026-07-14T16:59:52+00:00
+
+# touched on 2026-07-14T16:59:53+00:00
+
+# touched on 2026-07-14T16:59:56+00:00
+
+# touched on 2026-07-14T16:59:58+00:00
+
+# touched on 2026-07-14T17:00:02+00:00
+
+# touched on 2026-07-14T17:00:04+00:00
+
+# touched on 2026-07-14T17:00:10+00:00
+
+# touched on 2026-07-14T17:00:11+00:00
+
+# touched on 2026-07-14T17:00:21+00:00
+
+# touched on 2026-07-14T17:00:24+00:00
+
+# touched on 2026-07-14T17:00:28+00:00
+
+# touched on 2026-07-14T17:00:32+00:00
+
+# touched on 2026-07-14T17:00:36+00:00
+
+# touched on 2026-07-14T17:00:38+00:00
+
+# touched on 2026-07-14T17:00:40+00:00
